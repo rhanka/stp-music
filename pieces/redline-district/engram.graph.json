@@ -1,0 +1,226 @@
+{
+  "directed": false,
+  "multigraph": true,
+  "graph_format": "engram-graph/2",
+  "graph": {
+    "community_labels": {}
+  },
+  "topology_signature": "topo/2;n=7;e=6;[\"date_2026_12_26\",\"effort_default\",\"licence_cc_by_nc_4\",\"model_claude_opus_5_6\",\"piece_redline_district\",\"prompt_redline_brief\",\"prompt_redline_launch\"]|[\"piece_redline_district\",\"date_2026_12_26\",\"references\"];[\"piece_redline_district\",\"effort_default\",\"references\"];[\"piece_redline_district\",\"licence_cc_by_nc_4\",\"references\"];[\"piece_redline_district\",\"model_claude_opus_5_6\",\"references\"];[\"piece_redline_district\",\"prompt_redline_brief\",\"implements\"];[\"prompt_redline_launch\",\"prompt_redline_brief\",\"references\"]",
+  "nodes": [
+    {
+      "author": null,
+      "captured_at": "2026-12-26",
+      "community": null,
+      "community_name": null,
+      "contributor": null,
+      "file_type": "concept",
+      "id": "date_2026_12_26",
+      "label": "2026-12-26",
+      "rationale": null,
+      "source_file": "pieces/redline-district/PROVENANCE.md",
+      "source_location": null,
+      "source_url": null
+    },
+    {
+      "author": null,
+      "captured_at": "2026-12-26",
+      "community": null,
+      "community_name": null,
+      "contributor": null,
+      "file_type": "concept",
+      "id": "effort_default",
+      "label": "Effort: default, not set at launch",
+      "rationale": null,
+      "source_file": "pieces/redline-district/PROVENANCE.md",
+      "source_location": null,
+      "source_url": null
+    },
+    {
+      "author": null,
+      "captured_at": "2026-12-26",
+      "community": null,
+      "community_name": null,
+      "contributor": null,
+      "file_type": "concept",
+      "id": "licence_cc_by_nc_4",
+      "label": "CC BY-NC 4.0",
+      "rationale": null,
+      "source_file": "pieces/redline-district/PROVENANCE.md",
+      "source_location": null,
+      "source_url": null
+    },
+    {
+      "author": null,
+      "captured_at": "2026-12-26",
+      "community": null,
+      "community_name": null,
+      "contributor": null,
+      "file_type": "concept",
+      "id": "model_claude_opus_5_6",
+      "label": "claude-opus-5-6",
+      "rationale": null,
+      "source_file": "pieces/redline-district/PROVENANCE.md",
+      "source_location": null,
+      "source_url": null
+    },
+    {
+      "author": null,
+      "captured_at": "2026-12-26",
+      "community": null,
+      "community_name": null,
+      "contributor": null,
+      "file_type": "code",
+      "id": "piece_redline_district",
+      "label": "Redline District (race loop)",
+      "rationale": null,
+      "source_file": "pieces/redline-district/track.mjs",
+      "source_location": null,
+      "source_url": null
+    },
+    {
+      "author": null,
+      "captured_at": "2026-12-26",
+      "community": null,
+      "community_name": null,
+      "contributor": null,
+      "file_type": "document",
+      "id": "prompt_redline_brief",
+      "label": "Composition brief",
+      "rationale": null,
+      "source_file": "pieces/redline-district/BRIEF.md",
+      "source_location": null,
+      "source_url": null
+    },
+    {
+      "author": null,
+      "captured_at": "2026-12-26",
+      "community": null,
+      "community_name": null,
+      "contributor": null,
+      "file_type": "document",
+      "id": "prompt_redline_launch",
+      "label": "Launch prompt",
+      "rationale": null,
+      "source_file": "pieces/redline-district/LAUNCH-PROMPT.txt",
+      "source_location": null,
+      "source_url": null
+    }
+  ],
+  "links": [
+    {
+      "_src": "piece_redline_district",
+      "_tgt": "date_2026_12_26",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1,
+      "evidence_observations": [
+        {
+          "confidence": "EXTRACTED",
+          "confidence_score": 1,
+          "source_file": "pieces/redline-district/PROVENANCE.md",
+          "source_location": null
+        }
+      ],
+      "relation": "references",
+      "source": "piece_redline_district",
+      "source_file": "pieces/redline-district/PROVENANCE.md",
+      "target": "date_2026_12_26",
+      "weight": 1
+    },
+    {
+      "_src": "piece_redline_district",
+      "_tgt": "effort_default",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1,
+      "evidence_observations": [
+        {
+          "confidence": "EXTRACTED",
+          "confidence_score": 1,
+          "source_file": "pieces/redline-district/PROVENANCE.md",
+          "source_location": null
+        }
+      ],
+      "relation": "references",
+      "source": "piece_redline_district",
+      "source_file": "pieces/redline-district/PROVENANCE.md",
+      "target": "effort_default",
+      "weight": 1
+    },
+    {
+      "_src": "piece_redline_district",
+      "_tgt": "licence_cc_by_nc_4",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1,
+      "evidence_observations": [
+        {
+          "confidence": "EXTRACTED",
+          "confidence_score": 1,
+          "source_file": "pieces/redline-district/PROVENANCE.md",
+          "source_location": null
+        }
+      ],
+      "relation": "references",
+      "source": "piece_redline_district",
+      "source_file": "pieces/redline-district/PROVENANCE.md",
+      "target": "licence_cc_by_nc_4",
+      "weight": 1
+    },
+    {
+      "_src": "piece_redline_district",
+      "_tgt": "model_claude_opus_5_6",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1,
+      "evidence_observations": [
+        {
+          "confidence": "EXTRACTED",
+          "confidence_score": 1,
+          "source_file": "pieces/redline-district/PROVENANCE.md",
+          "source_location": null
+        }
+      ],
+      "relation": "references",
+      "source": "piece_redline_district",
+      "source_file": "pieces/redline-district/PROVENANCE.md",
+      "target": "model_claude_opus_5_6",
+      "weight": 1
+    },
+    {
+      "_src": "piece_redline_district",
+      "_tgt": "prompt_redline_brief",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1,
+      "evidence_observations": [
+        {
+          "confidence": "EXTRACTED",
+          "confidence_score": 1,
+          "source_file": "pieces/redline-district/BRIEF.md",
+          "source_location": null
+        }
+      ],
+      "relation": "implements",
+      "source": "piece_redline_district",
+      "source_file": "pieces/redline-district/BRIEF.md",
+      "target": "prompt_redline_brief",
+      "weight": 1
+    },
+    {
+      "_src": "prompt_redline_launch",
+      "_tgt": "prompt_redline_brief",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1,
+      "evidence_observations": [
+        {
+          "confidence": "EXTRACTED",
+          "confidence_score": 1,
+          "source_file": "pieces/redline-district/LAUNCH-PROMPT.txt",
+          "source_location": null
+        }
+      ],
+      "relation": "references",
+      "source": "prompt_redline_launch",
+      "source_file": "pieces/redline-district/LAUNCH-PROMPT.txt",
+      "target": "prompt_redline_brief",
+      "weight": 1
+    }
+  ],
+  "hyperedges": []
+}
