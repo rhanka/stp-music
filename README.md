@@ -11,3 +11,7 @@ Status: empty. First delivery planned on 30 December 2026.
 - Every file states its licence and origin. What cannot be traced stays out.
 
 Licence: MIT. Third-party material, when added, keeps its own licence and notice.
+
+## Pieces
+
+- [Redline District](pieces/redline-district/PROVENANCE.md), CC BY-NC 4.0.

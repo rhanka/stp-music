@@ -1,0 +1,1 @@
+Read <folder>/BRIEF.md and do it in <folder>/opus/ (write only there; do not look at the sibling folders). Check it by running `nice -n 19 node track.mjs`. Final answer: 3 lines describing the piece.
