@@ -1,0 +1,107 @@
+{
+  "styles": [
+    {
+      "id": "drum-and-bass",
+      "label": "Drum and bass"
+    },
+    {
+      "id": "course-de-nuit",
+      "label": "Course de nuit"
+    },
+    {
+      "id": "ambiance-film-action",
+      "label": "Ambiance film d'action"
+    },
+    {
+      "id": "synthese-par-code",
+      "label": "Synthèse par code"
+    }
+  ],
+  "sounds": [
+    {
+      "id": "redline-district",
+      "title": "Redline District",
+      "file": "audio/redline-district.mp3",
+      "version": 1,
+      "batch": "2026-12-26",
+      "by": "claude-opus-5-6",
+      "byType": "model",
+      "effort": "non fixé au lancement",
+      "licence": "CC BY-NC 4.0",
+      "credit": "Composition originale de claude-opus-5-6, CC BY-NC 4.0",
+      "styles": [
+        "drum-and-bass",
+        "course-de-nuit",
+        "ambiance-film-action",
+        "synthese-par-code"
+      ],
+      "promptRef": [
+        "prompts/compose-brief.md",
+        "prompts/redline-launch.txt"
+      ],
+      "initialVerdict": {
+        "verdict": "go"
+      }
+    },
+    {
+      "id": "rush",
+      "title": "Rush (extrait)",
+      "file": "audio/1-rush.mp3",
+      "version": 1,
+      "batch": "2026-12-26",
+      "by": "Of Far Different Nature",
+      "byType": "author",
+      "effort": null,
+      "licence": "CC BY 4.0",
+      "credit": "\"Rush\" by Of Far Different Nature (fardifferent.carrd.co), CC BY 4.0, excerpt",
+      "styles": [
+        "drum-and-bass",
+        "course-de-nuit"
+      ],
+      "promptRef": [],
+      "initialVerdict": {
+        "verdict": "go"
+      }
+    },
+    {
+      "id": "march",
+      "title": "March (extrait)",
+      "file": "audio/2-march.mp3",
+      "version": 1,
+      "batch": "2026-12-26",
+      "by": "Of Far Different Nature",
+      "byType": "author",
+      "effort": null,
+      "licence": "CC BY 4.0",
+      "credit": "\"March\" by Of Far Different Nature (fardifferent.carrd.co), CC BY 4.0, excerpt",
+      "styles": [
+        "drum-and-bass",
+        "course-de-nuit"
+      ],
+      "promptRef": [],
+      "initialVerdict": {
+        "verdict": "go"
+      }
+    },
+    {
+      "id": "thrust-sequence",
+      "title": "Thrust Sequence (extrait)",
+      "file": "audio/3-thrust-sequence.mp3",
+      "version": 1,
+      "batch": "2026-12-26",
+      "by": "Matthew Pablo",
+      "byType": "author",
+      "effort": null,
+      "licence": "CC BY 3.0",
+      "credit": "\"Thrust Sequence\" by Matthew Pablo (www.matthewpablo.com), CC BY 3.0, excerpt",
+      "styles": [
+        "drum-and-bass",
+        "course-de-nuit"
+      ],
+      "promptRef": [],
+      "initialVerdict": {
+        "verdict": "go"
+      }
+    }
+  ]
+}

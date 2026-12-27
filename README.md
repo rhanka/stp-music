@@ -15,3 +15,7 @@ Licence: MIT. Third-party material, when added, keeps its own licence and notice
 ## Pieces
 
 - [Redline District](pieces/redline-district/PROVENANCE.md), CC BY-NC 4.0.
+
+## Listening page
+
+Sources in [docs/](docs/README.md). Third-party excerpts keep their own licence, shown with each sound.
