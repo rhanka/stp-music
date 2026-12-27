@@ -1,0 +1,401 @@
+{
+ "nodes": [
+  {
+   "id": "sound_redline_district",
+   "label": "Redline District",
+   "file_type": "code",
+   "source_file": "audio/redline-district.mp3",
+   "source_location": null,
+   "source_url": null,
+   "captured_at": "2026-12-26",
+   "author": null,
+   "contributor": null,
+   "rationale": null
+  },
+  {
+   "id": "style_drum_and_bass",
+   "label": "Drum and bass (provisional)",
+   "file_type": "concept",
+   "source_file": "catalogue.json",
+   "source_location": null,
+   "source_url": null,
+   "captured_at": "2026-12-26",
+   "author": null,
+   "contributor": null,
+   "rationale": null
+  },
+  {
+   "id": "style_course_de_nuit",
+   "label": "Course de nuit (provisional)",
+   "file_type": "concept",
+   "source_file": "catalogue.json",
+   "source_location": null,
+   "source_url": null,
+   "captured_at": "2026-12-26",
+   "author": null,
+   "contributor": null,
+   "rationale": null
+  },
+  {
+   "id": "style_ambiance_film_action",
+   "label": "Ambiance film d'action (provisional)",
+   "file_type": "concept",
+   "source_file": "catalogue.json",
+   "source_location": null,
+   "source_url": null,
+   "captured_at": "2026-12-26",
+   "author": null,
+   "contributor": null,
+   "rationale": null
+  },
+  {
+   "id": "style_synthese_par_code",
+   "label": "Synthèse par code (provisional)",
+   "file_type": "concept",
+   "source_file": "catalogue.json",
+   "source_location": null,
+   "source_url": null,
+   "captured_at": "2026-12-26",
+   "author": null,
+   "contributor": null,
+   "rationale": null
+  },
+  {
+   "id": "model_claude_opus_5_6",
+   "label": "claude-opus-5-6",
+   "file_type": "concept",
+   "source_file": "catalogue.json",
+   "source_location": null,
+   "source_url": null,
+   "captured_at": "2026-12-26",
+   "author": null,
+   "contributor": null,
+   "rationale": null
+  },
+  {
+   "id": "licence_cc_by_nc_4_0",
+   "label": "CC BY-NC 4.0",
+   "file_type": "concept",
+   "source_file": "catalogue.json",
+   "source_location": null,
+   "source_url": null,
+   "captured_at": "2026-12-26",
+   "author": null,
+   "contributor": null,
+   "rationale": null
+  },
+  {
+   "id": "prompt_prompts_compose_brief_md",
+   "label": "prompts/compose-brief.md",
+   "file_type": "document",
+   "source_file": "prompts/compose-brief.md",
+   "source_location": null,
+   "source_url": null,
+   "captured_at": "2026-12-26",
+   "author": null,
+   "contributor": null,
+   "rationale": null
+  },
+  {
+   "id": "prompt_prompts_redline_launch_txt",
+   "label": "prompts/redline-launch.txt",
+   "file_type": "document",
+   "source_file": "prompts/redline-launch.txt",
+   "source_location": null,
+   "source_url": null,
+   "captured_at": "2026-12-26",
+   "author": null,
+   "contributor": null,
+   "rationale": null
+  },
+  {
+   "id": "sound_rush",
+   "label": "Rush (extrait)",
+   "file_type": "code",
+   "source_file": "audio/1-rush.mp3",
+   "source_location": null,
+   "source_url": null,
+   "captured_at": "2026-12-26",
+   "author": null,
+   "contributor": null,
+   "rationale": null
+  },
+  {
+   "id": "author_of_far_different_nature",
+   "label": "Of Far Different Nature",
+   "file_type": "concept",
+   "source_file": "catalogue.json",
+   "source_location": null,
+   "source_url": null,
+   "captured_at": "2026-12-26",
+   "author": null,
+   "contributor": null,
+   "rationale": null
+  },
+  {
+   "id": "licence_cc_by_4_0",
+   "label": "CC BY 4.0",
+   "file_type": "concept",
+   "source_file": "catalogue.json",
+   "source_location": null,
+   "source_url": null,
+   "captured_at": "2026-12-26",
+   "author": null,
+   "contributor": null,
+   "rationale": null
+  },
+  {
+   "id": "sound_march",
+   "label": "March (extrait)",
+   "file_type": "code",
+   "source_file": "audio/2-march.mp3",
+   "source_location": null,
+   "source_url": null,
+   "captured_at": "2026-12-26",
+   "author": null,
+   "contributor": null,
+   "rationale": null
+  },
+  {
+   "id": "sound_thrust_sequence",
+   "label": "Thrust Sequence (extrait)",
+   "file_type": "code",
+   "source_file": "audio/3-thrust-sequence.mp3",
+   "source_location": null,
+   "source_url": null,
+   "captured_at": "2026-12-26",
+   "author": null,
+   "contributor": null,
+   "rationale": null
+  },
+  {
+   "id": "author_matthew_pablo",
+   "label": "Matthew Pablo",
+   "file_type": "concept",
+   "source_file": "catalogue.json",
+   "source_location": null,
+   "source_url": null,
+   "captured_at": "2026-12-26",
+   "author": null,
+   "contributor": null,
+   "rationale": null
+  },
+  {
+   "id": "licence_cc_by_3_0",
+   "label": "CC BY 3.0",
+   "file_type": "concept",
+   "source_file": "catalogue.json",
+   "source_location": null,
+   "source_url": null,
+   "captured_at": "2026-12-26",
+   "author": null,
+   "contributor": null,
+   "rationale": null
+  }
+ ],
+ "edges": [
+  {
+   "source": "sound_redline_district",
+   "target": "style_drum_and_bass",
+   "relation": "references",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1,
+   "source_file": "catalogue.json",
+   "source_location": null,
+   "weight": 1
+  },
+  {
+   "source": "sound_redline_district",
+   "target": "style_course_de_nuit",
+   "relation": "references",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1,
+   "source_file": "catalogue.json",
+   "source_location": null,
+   "weight": 1
+  },
+  {
+   "source": "sound_redline_district",
+   "target": "style_ambiance_film_action",
+   "relation": "references",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1,
+   "source_file": "catalogue.json",
+   "source_location": null,
+   "weight": 1
+  },
+  {
+   "source": "sound_redline_district",
+   "target": "style_synthese_par_code",
+   "relation": "references",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1,
+   "source_file": "catalogue.json",
+   "source_location": null,
+   "weight": 1
+  },
+  {
+   "source": "sound_redline_district",
+   "target": "model_claude_opus_5_6",
+   "relation": "references",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1,
+   "source_file": "catalogue.json",
+   "source_location": null,
+   "weight": 1
+  },
+  {
+   "source": "sound_redline_district",
+   "target": "licence_cc_by_nc_4_0",
+   "relation": "references",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1,
+   "source_file": "catalogue.json",
+   "source_location": null,
+   "weight": 1
+  },
+  {
+   "source": "sound_redline_district",
+   "target": "prompt_prompts_compose_brief_md",
+   "relation": "references",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1,
+   "source_file": "catalogue.json",
+   "source_location": null,
+   "weight": 1
+  },
+  {
+   "source": "sound_redline_district",
+   "target": "prompt_prompts_redline_launch_txt",
+   "relation": "references",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1,
+   "source_file": "catalogue.json",
+   "source_location": null,
+   "weight": 1
+  },
+  {
+   "source": "sound_rush",
+   "target": "style_drum_and_bass",
+   "relation": "references",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1,
+   "source_file": "catalogue.json",
+   "source_location": null,
+   "weight": 1
+  },
+  {
+   "source": "sound_rush",
+   "target": "style_course_de_nuit",
+   "relation": "references",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1,
+   "source_file": "catalogue.json",
+   "source_location": null,
+   "weight": 1
+  },
+  {
+   "source": "sound_rush",
+   "target": "author_of_far_different_nature",
+   "relation": "references",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1,
+   "source_file": "catalogue.json",
+   "source_location": null,
+   "weight": 1
+  },
+  {
+   "source": "sound_rush",
+   "target": "licence_cc_by_4_0",
+   "relation": "references",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1,
+   "source_file": "catalogue.json",
+   "source_location": null,
+   "weight": 1
+  },
+  {
+   "source": "sound_march",
+   "target": "style_drum_and_bass",
+   "relation": "references",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1,
+   "source_file": "catalogue.json",
+   "source_location": null,
+   "weight": 1
+  },
+  {
+   "source": "sound_march",
+   "target": "style_course_de_nuit",
+   "relation": "references",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1,
+   "source_file": "catalogue.json",
+   "source_location": null,
+   "weight": 1
+  },
+  {
+   "source": "sound_march",
+   "target": "author_of_far_different_nature",
+   "relation": "references",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1,
+   "source_file": "catalogue.json",
+   "source_location": null,
+   "weight": 1
+  },
+  {
+   "source": "sound_march",
+   "target": "licence_cc_by_4_0",
+   "relation": "references",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1,
+   "source_file": "catalogue.json",
+   "source_location": null,
+   "weight": 1
+  },
+  {
+   "source": "sound_thrust_sequence",
+   "target": "style_drum_and_bass",
+   "relation": "references",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1,
+   "source_file": "catalogue.json",
+   "source_location": null,
+   "weight": 1
+  },
+  {
+   "source": "sound_thrust_sequence",
+   "target": "style_course_de_nuit",
+   "relation": "references",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1,
+   "source_file": "catalogue.json",
+   "source_location": null,
+   "weight": 1
+  },
+  {
+   "source": "sound_thrust_sequence",
+   "target": "author_matthew_pablo",
+   "relation": "references",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1,
+   "source_file": "catalogue.json",
+   "source_location": null,
+   "weight": 1
+  },
+  {
+   "source": "sound_thrust_sequence",
+   "target": "licence_cc_by_3_0",
+   "relation": "references",
+   "confidence": "EXTRACTED",
+   "confidence_score": 1,
+   "source_file": "catalogue.json",
+   "source_location": null,
+   "weight": 1
+  }
+ ],
+ "hyperedges": [],
+ "input_tokens": 0,
+ "output_tokens": 0
+}

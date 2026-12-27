@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<title>Écoute des sons</title>
+<meta name="claude:search" content="Page d'écoute des sons de jeu, en français, pensée pour le téléphone. On écoute chaque son, puis on répond Go ou No go avec un court commentaire. Les lots les plus récents sont en tête, avec source, licence et styles.">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<style>
+:root{color-scheme:light dark;--bg:#f4f4f6;--card:#fff;--fg:#17171c;--mute:#5d5d68;--line:#d9d9df;--go:#146c36;--no:#a8201a}
+@media (prefers-color-scheme:dark){:root{--bg:#111114;--card:#1c1c21;--fg:#ececf1;--mute:#a4a4b0;--line:#34343c;--go:#3ea864;--no:#e4655d}}
+:root[data-theme="light"]{color-scheme:light;--bg:#f4f4f6;--card:#fff;--fg:#17171c;--mute:#5d5d68;--line:#d9d9df;--go:#146c36;--no:#a8201a}
+:root[data-theme="dark"]{color-scheme:dark;--bg:#111114;--card:#1c1c21;--fg:#ececf1;--mute:#a4a4b0;--line:#34343c;--go:#3ea864;--no:#e4655d}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--fg);font:16px/1.45 system-ui,sans-serif}
+main{max-width:36rem;margin:0 auto;padding:16px 12px 48px}
+h1{font-size:1.4rem;margin:0 0 4px}
+h2{font-size:1rem;margin:24px 0 8px;color:var(--mute)}
+h3{font-size:1.1rem;margin:0 0 4px}
+p{margin:4px 0}
+.mute{color:var(--mute);font-size:.875rem;overflow-wrap:anywhere}
+article{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:14px;margin-bottom:12px}
+.tags{display:flex;flex-wrap:wrap;gap:6px;margin:8px 0}
+.tags span{border:1px solid var(--line);border-radius:99px;padding:1px 9px;font-size:.8rem}
+audio{width:100%;margin:4px 0 8px}
+.buttons{display:flex;gap:10px}
+button{flex:1;min-height:48px;border-radius:10px;border:2px solid;background:transparent;font:600 1rem system-ui,sans-serif;cursor:pointer}
+button.go{color:var(--go)}
+button.nogo{color:var(--no)}
+button[aria-pressed="true"]{color:var(--card)}
+button.go[aria-pressed="true"]{background:var(--go)}
+button.nogo[aria-pressed="true"]{background:var(--no)}
+button:disabled{opacity:.6;cursor:default}
+input{width:100%;margin-top:10px;min-height:44px;padding:8px 10px;border:1px solid var(--line);border-radius:8px;background:var(--bg);color:var(--fg);font:inherit}
+#copy{width:100%;margin-top:12px}
+textarea{width:100%;padding:8px;border:1px solid var(--line);border-radius:8px;background:var(--card);color:var(--fg);font:inherit}
+.verdict{margin-top:10px;font-weight:600}
+</style>
+</head>
+<body>
+<main>
+<h1>Écoute des sons</h1>
+<p id="status" class="mute" role="status">Chargement…</p>
+<div id="list"></div>
+<section id="reply" hidden>
+<button id="copy" type="button">Copier ma réponse</button>
+<p id="copied" class="mute" role="status"></p>
+<textarea id="box" rows="6" readonly hidden aria-label="Ma réponse"></textarea>
+<p class="mute">Colle la réponse dans la conversation : sans cela, rien n'est enregistré.</p>
+</section>
+</main>
+<script>
+(async () => {
+  const $status = document.getElementById("status");
+  const $reply = document.getElementById("reply"), $copy = document.getElementById("copy"), $copied = document.getElementById("copied"), $box = document.getElementById("box");
+  const el = (tag, text, cls) => {
+    const e = document.createElement(tag);
+    if (text != null) e.textContent = text;
+    if (cls) e.className = cls;
+    return e;
+  };
+  const store = {
+    get(k) { try { return localStorage.getItem(k); } catch { return null; } },
+    set(k, v) { try { v ? localStorage.setItem(k, v) : localStorage.removeItem(k); } catch {} }
+  };
+  const label = (v) => (v === "go" ? "Go" : "No go");
+
+  let data;
+  try {
+    const res = await fetch("catalogue.json");
+    if (!res.ok) throw new Error(res.status);
+    data = await res.json();
+  } catch {
+    $status.textContent = "Liste des sons illisible. Recharge la page.";
+    return;
+  }
+
+  const read = (id) => {
+    try { return JSON.parse(store.get("verdict:" + id)); } catch { return null; }
+  };
+  const saved = new Map();
+
+  function paint(sound) {
+    const c = cards.get(sound.id);
+    const doc = saved.get(sound.id);
+    const current = doc && doc.version === sound.version ? doc : null;
+    const initial = sound.initialVerdict;
+    const verdict = current ? current.verdict : initial ? initial.verdict : null;
+    for (const [v, b] of Object.entries(c.buttons)) b.setAttribute("aria-pressed", String(v === verdict));
+    if (current) c.verdict.textContent = "Ta réponse : " + label(current.verdict);
+    else if (initial) c.verdict.textContent = "Verdict déjà donné : " + label(initial.verdict);
+    else c.verdict.textContent = doc ? "Nouvelle version à juger" : "À juger";
+  }
+
+  function save(sound, verdict) {
+    const c = cards.get(sound.id);
+    const doc = { verdict, comment: c.input.value.trim(), version: sound.version };
+    saved.set(sound.id, doc);
+    store.set("verdict:" + sound.id, JSON.stringify(doc));
+    c.note.textContent = store.get("verdict:" + sound.id) ? "Gardé sur cet appareil, pas encore transmis." : "Non gardé après fermeture : copie ta réponse maintenant.";
+    paint(sound);
+    refresh();
+  }
+
+  function answer() {
+    return data.sounds.flatMap((s) => {
+      const d = saved.get(s.id);
+      if (!d || d.version !== s.version) return [];
+      const comment = (d.comment || "").replace(/\s+/g, " ");
+      return ["Son " + s.id + " : " + (d.verdict === "go" ? "go" : "no go") + (comment ? " — " + comment : "")];
+    }).join("\n");
+  }
+
+  function refresh() {
+    const text = answer();
+    $copy.disabled = !text;
+    if (!$box.hidden) $box.value = text;
+    $copied.textContent = "";
+  }
+
+  const cards = new Map();
+  const styleLabel = new Map(data.styles.map((s) => [s.id, s.label]));
+  const batches = [...new Set(data.sounds.map((s) => s.batch))].sort().reverse();
+  for (const batch of batches) {
+    document.getElementById("list").append(el("h2", "Lot du " + new Date(batch.slice(0, 10) + "T12:00:00").toLocaleDateString("fr-FR")));
+    for (const sound of data.sounds.filter((s) => s.batch === batch)) {
+      const card = el("article");
+      const source = [sound.by, sound.effort ? "effort : " + sound.effort : null, sound.batch.slice(0, 10), "licence : " + sound.licence];
+      card.append(el("h3", sound.title), el("p", source.filter(Boolean).join(" · "), "mute"));
+      const tags = el("div", null, "tags");
+      for (const id of sound.styles) tags.append(el("span", styleLabel.get(id) || id));
+      const audio = el("audio");
+      audio.controls = true;
+      audio.preload = "none";
+      audio.src = sound.file;
+      const row = el("div", null, "buttons");
+      const buttons = {};
+      for (const v of ["go", "nogo"]) {
+        const b = el("button", label(v), v);
+        b.type = "button";
+        b.addEventListener("click", () => save(sound, v));
+        buttons[v] = b;
+        row.append(b);
+      }
+      const input = el("input");
+      input.maxLength = 200;
+      input.placeholder = "Commentaire court";
+      input.setAttribute("aria-label", "Commentaire sur " + sound.title);
+      const kept = read(sound.id);
+      if (kept) saved.set(sound.id, kept);
+      input.value = store.get("draft:" + sound.id) || (kept && kept.version === sound.version && kept.comment) || "";
+      input.addEventListener("input", () => {
+        store.set("draft:" + sound.id, input.value);
+        const doc = saved.get(sound.id);
+        const current = doc && doc.version === sound.version ? doc.verdict : null;
+        const first = sound.initialVerdict && sound.initialVerdict.verdict;
+        if (current || (first && input.value.trim())) save(sound, current || first);
+      });
+      const verdict = el("p", null, "verdict");
+      const note = el("p", null, "mute");
+      note.setAttribute("role", "status");
+      card.append(tags, audio, row, input, verdict, note, el("p", sound.credit, "mute"));
+      document.getElementById("list").append(card);
+      cards.set(sound.id, { buttons, input, verdict, note });
+      paint(sound);
+    }
+  }
+  document.addEventListener("play", (e) => {
+    for (const a of document.querySelectorAll("audio")) if (a !== e.target) a.pause();
+  }, true);
+
+  $status.textContent = "Écoute, puis Go ou No go. Ta réponse n'est enregistrée qu'une fois collée dans la conversation.";
+  $reply.hidden = false;
+  refresh();
+  $copy.addEventListener("click", async () => {
+    const text = answer();
+    try {
+      await navigator.clipboard.writeText(text);
+      $copied.textContent = "Copié. Colle-le dans la conversation pour l'enregistrer.";
+    } catch {
+      $box.hidden = false;
+      $box.value = text;
+      $box.select();
+      $copied.textContent = "Copie impossible : copie ce texte à la main, puis colle-le dans la conversation.";
+    }
+  });
+})();
+</script>
+</body>
+</html>
