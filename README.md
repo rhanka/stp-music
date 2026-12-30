@@ -1,13 +1,14 @@
 # stp-music
 
-A small player and original pieces written as notes, for web games. No audio recording.
-
-Status: empty. First delivery planned on 30 December 2026.
+Music for web games: original pieces, and our own versions of well-known free works in several styles.
 
 ## Rules
 - Styles and themes are set by the Sentropic design system; their ontology is held by engram. This repository applies them and defines none of its own.
 - The authors of the pieces are invented personas, and are said to be invented wherever they are shown.
-- No existing work, theme or recording is transcribed or imitated. Resemblance with existing works is not yet checked.
+- An existing work is used only when its composition is in the public domain and we have read an old score of it: see the [catalogue](catalogue/WORKS.md). The arrangement is ours. No recording, no modern arrangement and no artist's style by name is copied.
+- One work, several styles: every version keeps the melody of the same score file.
+- A style is opened by the owner's ear. Gentle: accepted on 30 December 2026. Punk rock from sampled notes: refused; another way is being tried, and no punk version is published before it is accepted.
+- A version made with a generative model says so, with the model and its licence.
 - Every file states its licence and origin. What cannot be traced stays out.
 
 Licence: MIT. Third-party material, when added, keeps its own licence and notice.

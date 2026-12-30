@@ -1,0 +1,608 @@
+{
+  "works": [
+    {
+      "id": "furet",
+      "title": "Il court, il court, le furet",
+      "author": "traditional, France",
+      "authorDied": null,
+      "knownBy": "children's round",
+      "styles": [
+        "gentle",
+        "punk"
+      ],
+      "fits": "kart: mountain pass",
+      "source": "Weckerlin, Chansons et rondes enfantines, Garnier, 1870, p. 86",
+      "rights": "public domain, source read"
+    },
+    {
+      "id": "clair-de-la-lune",
+      "title": "Au clair de la lune",
+      "author": "traditional, France",
+      "authorDied": null,
+      "knownBy": "first tune of every beginner",
+      "styles": [
+        "gentle",
+        "punk"
+      ],
+      "fits": "car: night city",
+      "source": "Weckerlin, Chansons et rondes enfantines, Garnier, 1870, p. 32",
+      "rights": "public domain, source read"
+    },
+    {
+      "id": "frere-jacques",
+      "title": "Frère Jacques",
+      "author": "traditional, France",
+      "authorDied": null,
+      "knownBy": "canon",
+      "styles": [
+        "gentle",
+        "punk"
+      ],
+      "fits": "kart: Paris",
+      "source": "Weckerlin, Chansons et rondes enfantines, Garnier, 1870, p. 85",
+      "rights": "public domain, source read"
+    },
+    {
+      "id": "dagobert",
+      "title": "Le bon roi Dagobert",
+      "author": "traditional, France",
+      "authorDied": null,
+      "knownBy": "children's song",
+      "styles": [
+        "gentle",
+        "punk"
+      ],
+      "fits": "kart: Paris cartoon",
+      "source": "Weckerlin, Chansons et rondes enfantines, Garnier, 1870, p. 47",
+      "rights": "public domain, source read"
+    },
+    {
+      "id": "cadet-rousselle",
+      "title": "Cadet Rousselle",
+      "author": "traditional, France",
+      "authorDied": null,
+      "knownBy": "children's song",
+      "styles": [
+        "gentle",
+        "punk"
+      ],
+      "fits": "kart: Paris 1900",
+      "source": "Weckerlin, Chansons et rondes enfantines, Garnier, 1870, p. 72",
+      "rights": "public domain, source read"
+    },
+    {
+      "id": "promenons-nous",
+      "title": "Prom'nons-nous dans les bois",
+      "author": "traditional, France",
+      "authorDied": null,
+      "knownBy": "the wolf game",
+      "styles": [
+        "gentle",
+        "punk"
+      ],
+      "fits": "kart: jungle",
+      "source": "Weckerlin, Chansons et rondes enfantines, Garnier, 1870, p. 60",
+      "rights": "public domain, source read"
+    },
+    {
+      "id": "pont-avignon",
+      "title": "Sur le pont d'Avignon",
+      "author": "traditional, France",
+      "authorDied": null,
+      "knownBy": "the dance on the bridge",
+      "styles": [
+        "gentle",
+        "punk"
+      ],
+      "fits": "kart: beach",
+      "source": "Weckerlin, Chansons et rondes enfantines, Garnier, 1870, p. 20",
+      "rights": "public domain, source read"
+    },
+    {
+      "id": "jingle-bells",
+      "title": "Jingle Bells",
+      "author": "James Lord Pierpont",
+      "authorDied": 1893,
+      "knownBy": "Christmas",
+      "styles": [
+        "punk",
+        "bells"
+      ],
+      "fits": "snow, December",
+      "source": null,
+      "rights": "expected public domain, source to read"
+    },
+    {
+      "id": "drunken-sailor",
+      "title": "Drunken Sailor",
+      "author": "traditional, sea shanty",
+      "authorDied": null,
+      "knownBy": "sailors' chorus",
+      "styles": [
+        "folk punk",
+        "accordion"
+      ],
+      "fits": "boats",
+      "source": null,
+      "rights": "expected public domain, source to read"
+    },
+    {
+      "id": "greensleeves",
+      "title": "Greensleeves",
+      "author": "traditional, England",
+      "authorDied": null,
+      "knownBy": "Renaissance ballad",
+      "styles": [
+        "guitar",
+        "celtic rock"
+      ],
+      "fits": "castles, puzzles",
+      "source": null,
+      "rights": "expected public domain, source to read"
+    },
+    {
+      "id": "korobeiniki",
+      "title": "Korobeiniki",
+      "author": "traditional, Russia",
+      "authorDied": null,
+      "knownBy": "fast Russian dance",
+      "styles": [
+        "ska",
+        "8-bit"
+      ],
+      "fits": "none before advice: tied in the public mind to a puzzle game of others",
+      "source": null,
+      "rights": "expected public domain, source to read"
+    },
+    {
+      "id": "cancan",
+      "title": "Orpheus in the Underworld: galop",
+      "author": "Jacques Offenbach",
+      "authorDied": 1880,
+      "knownBy": "French cancan",
+      "styles": [
+        "punk",
+        "ska"
+      ],
+      "fits": "kart: Paris 1900",
+      "source": null,
+      "rights": "expected public domain, source to read"
+    },
+    {
+      "id": "william-tell",
+      "title": "William Tell: finale of the overture",
+      "author": "Gioachino Rossini",
+      "authorDied": 1868,
+      "knownBy": "galloping horses",
+      "styles": [
+        "punk",
+        "surf"
+      ],
+      "fits": "kart",
+      "source": null,
+      "rights": "expected public domain, source to read"
+    },
+    {
+      "id": "beethoven-5",
+      "title": "Symphony no. 5: first movement",
+      "author": "Ludwig van Beethoven",
+      "authorDied": 1827,
+      "knownBy": "pom pom pom pom",
+      "styles": [
+        "metal"
+      ],
+      "fits": "car: night city",
+      "source": null,
+      "rights": "expected public domain, source to read"
+    },
+    {
+      "id": "ode-to-joy",
+      "title": "Symphony no. 9: Ode to Joy",
+      "author": "Ludwig van Beethoven",
+      "authorDied": 1827,
+      "knownBy": "the European anthem",
+      "styles": [
+        "punk",
+        "brass"
+      ],
+      "fits": "podium",
+      "source": null,
+      "rights": "expected public domain, source to read"
+    },
+    {
+      "id": "fur-elise",
+      "title": "Für Elise",
+      "author": "Ludwig van Beethoven",
+      "authorDied": 1827,
+      "knownBy": "first notes on the piano",
+      "styles": [
+        "8-bit",
+        "reggae"
+      ],
+      "fits": "platform games",
+      "source": null,
+      "rights": "expected public domain, source to read"
+    },
+    {
+      "id": "turkish-march",
+      "title": "Piano sonata no. 11: Turkish March",
+      "author": "Wolfgang Amadeus Mozart",
+      "authorDied": 1791,
+      "knownBy": "hopping piano",
+      "styles": [
+        "ska",
+        "8-bit"
+      ],
+      "fits": "platform games, pinball",
+      "source": null,
+      "rights": "expected public domain, source to read"
+    },
+    {
+      "id": "night-music",
+      "title": "Eine kleine Nachtmusik",
+      "author": "Wolfgang Amadeus Mozart",
+      "authorDied": 1791,
+      "knownBy": "the opening call",
+      "styles": [
+        "swing",
+        "8-bit"
+      ],
+      "fits": "board games",
+      "source": null,
+      "rights": "expected public domain, source to read"
+    },
+    {
+      "id": "summer-storm",
+      "title": "The Four Seasons: Summer, third movement",
+      "author": "Antonio Vivaldi",
+      "authorDied": 1741,
+      "knownBy": "furious violins",
+      "styles": [
+        "metal"
+      ],
+      "fits": "car",
+      "source": null,
+      "rights": "expected public domain, source to read"
+    },
+    {
+      "id": "spring",
+      "title": "The Four Seasons: Spring",
+      "author": "Antonio Vivaldi",
+      "authorDied": 1741,
+      "knownBy": "birds and sun",
+      "styles": [
+        "acoustic",
+        "bossa"
+      ],
+      "fits": "gardens",
+      "source": null,
+      "rights": "expected public domain, source to read"
+    },
+    {
+      "id": "mountain-king",
+      "title": "Peer Gynt: In the Hall of the Mountain King",
+      "author": "Edvard Grieg",
+      "authorDied": 1907,
+      "knownBy": "faster and faster",
+      "styles": [
+        "metal",
+        "electro"
+      ],
+      "fits": "last lap, chase",
+      "source": null,
+      "rights": "expected public domain, source to read"
+    },
+    {
+      "id": "morning",
+      "title": "Peer Gynt: Morning Mood",
+      "author": "Edvard Grieg",
+      "authorDied": 1907,
+      "knownBy": "sunrise",
+      "styles": [
+        "soft guitar"
+      ],
+      "fits": "puzzles",
+      "source": null,
+      "rights": "expected public domain, source to read"
+    },
+    {
+      "id": "valkyries",
+      "title": "Ride of the Valkyries",
+      "author": "Richard Wagner",
+      "authorDied": 1883,
+      "knownBy": "the charge",
+      "styles": [
+        "metal",
+        "brass"
+      ],
+      "fits": "last lap",
+      "source": null,
+      "rights": "expected public domain, source to read"
+    },
+    {
+      "id": "toccata",
+      "title": "Toccata and Fugue in D minor, BWV 565",
+      "author": "attributed to Johann Sebastian Bach",
+      "authorDied": 1750,
+      "knownBy": "horror film organ",
+      "styles": [
+        "organ rock"
+      ],
+      "fits": "pinball",
+      "source": null,
+      "rights": "expected public domain, source to read"
+    },
+    {
+      "id": "bald-mountain",
+      "title": "Night on Bald Mountain",
+      "author": "Modest Mussorgsky (arranged by Rimsky-Korsakov)",
+      "authorDied": 1908,
+      "knownBy": "witches' night",
+      "styles": [
+        "metal"
+      ],
+      "fits": "pinball, night",
+      "source": null,
+      "rights": "expected public domain, source to read"
+    },
+    {
+      "id": "great-gate",
+      "title": "Pictures at an Exhibition: The Great Gate of Kiev",
+      "author": "Modest Mussorgsky",
+      "authorDied": 1881,
+      "knownBy": "solemn bells; piano score only, an orchestral version by others has its own rights",
+      "styles": [
+        "brass rock"
+      ],
+      "fits": "victory",
+      "source": null,
+      "rights": "expected public domain, source to read"
+    },
+    {
+      "id": "bumblebee",
+      "title": "Flight of the Bumblebee",
+      "author": "Nikolai Rimsky-Korsakov",
+      "authorDied": 1908,
+      "knownBy": "the insect",
+      "styles": [
+        "shred guitar"
+      ],
+      "fits": "speed, hurry-up",
+      "source": null,
+      "rights": "expected public domain, source to read"
+    },
+    {
+      "id": "sugar-plum",
+      "title": "The Nutcracker: Dance of the Sugar Plum Fairy",
+      "author": "Pyotr Tchaikovsky",
+      "authorDied": 1893,
+      "knownBy": "celesta",
+      "styles": [
+        "music box",
+        "trap"
+      ],
+      "fits": "puzzles, December",
+      "source": null,
+      "rights": "expected public domain, source to read"
+    },
+    {
+      "id": "swan-lake",
+      "title": "Swan Lake: scene",
+      "author": "Pyotr Tchaikovsky",
+      "authorDied": 1893,
+      "knownBy": "the oboe of the swans",
+      "styles": [
+        "metal ballad"
+      ],
+      "fits": "night",
+      "source": null,
+      "rights": "expected public domain, source to read"
+    },
+    {
+      "id": "1812",
+      "title": "1812 Overture: finale",
+      "author": "Pyotr Tchaikovsky",
+      "authorDied": 1893,
+      "knownBy": "the cannons",
+      "styles": [
+        "punk",
+        "brass"
+      ],
+      "fits": "victory",
+      "source": null,
+      "rights": "expected public domain, source to read"
+    },
+    {
+      "id": "radetzky",
+      "title": "Radetzky March",
+      "author": "Johann Strauss I",
+      "authorDied": 1849,
+      "knownBy": "clapping hands",
+      "styles": [
+        "ska punk"
+      ],
+      "fits": "start grid",
+      "source": null,
+      "rights": "expected public domain, source to read"
+    },
+    {
+      "id": "blue-danube",
+      "title": "The Blue Danube",
+      "author": "Johann Strauss II",
+      "authorDied": 1899,
+      "knownBy": "the waltz",
+      "styles": [
+        "reggae",
+        "waltz"
+      ],
+      "fits": "boats",
+      "source": null,
+      "rights": "expected public domain, source to read"
+    },
+    {
+      "id": "hungarian-5",
+      "title": "Hungarian Dance no. 5",
+      "author": "Johannes Brahms",
+      "authorDied": 1897,
+      "knownBy": "slow then fast",
+      "styles": [
+        "gypsy punk"
+      ],
+      "fits": "kart",
+      "source": null,
+      "rights": "expected public domain, source to read"
+    },
+    {
+      "id": "hungarian-rhapsody",
+      "title": "Hungarian Rhapsody no. 2",
+      "author": "Franz Liszt",
+      "authorDied": 1886,
+      "knownBy": "cartoon chases",
+      "styles": [
+        "swing",
+        "punk"
+      ],
+      "fits": "kart: cartoon",
+      "source": null,
+      "rights": "expected public domain, source to read"
+    },
+    {
+      "id": "toreador",
+      "title": "Carmen: Toreador Song",
+      "author": "Georges Bizet",
+      "authorDied": 1875,
+      "knownBy": "the bullring",
+      "styles": [
+        "ska",
+        "brass"
+      ],
+      "fits": "start grid",
+      "source": null,
+      "rights": "expected public domain, source to read"
+    },
+    {
+      "id": "habanera",
+      "title": "Carmen: Habanera",
+      "author": "Georges Bizet",
+      "authorDied": 1875,
+      "knownBy": "the slow dance",
+      "styles": [
+        "dub",
+        "tango"
+      ],
+      "fits": "garage, menus",
+      "source": null,
+      "rights": "expected public domain, source to read"
+    },
+    {
+      "id": "maple-leaf",
+      "title": "Maple Leaf Rag",
+      "author": "Scott Joplin",
+      "authorDied": 1917,
+      "knownBy": "ragtime piano",
+      "styles": [
+        "ragtime",
+        "punk"
+      ],
+      "fits": "1900, card games",
+      "source": null,
+      "rights": "expected public domain, source to read"
+    },
+    {
+      "id": "entertainer",
+      "title": "The Entertainer",
+      "author": "Scott Joplin",
+      "authorDied": 1917,
+      "knownBy": "ragtime piano",
+      "styles": [
+        "ragtime",
+        "ukulele"
+      ],
+      "fits": "1900, card games",
+      "source": null,
+      "rights": "expected public domain, source to read"
+    },
+    {
+      "id": "danse-macabre",
+      "title": "Danse macabre",
+      "author": "Camille Saint-Saëns",
+      "authorDied": 1921,
+      "knownBy": "skeletons' waltz",
+      "styles": [
+        "gothic rock"
+      ],
+      "fits": "pinball, night",
+      "source": null,
+      "rights": "expected public domain, source to read"
+    },
+    {
+      "id": "gymnopedie-1",
+      "title": "Gymnopédie no. 1",
+      "author": "Erik Satie",
+      "authorDied": 1925,
+      "knownBy": "calm piano",
+      "styles": [
+        "ambient"
+      ],
+      "fits": "puzzles",
+      "source": null,
+      "rights": "expected public domain, source to read"
+    },
+    {
+      "id": "debussy-clair",
+      "title": "Suite bergamasque: Clair de lune",
+      "author": "Claude Debussy",
+      "authorDied": 1918,
+      "knownBy": "moonlight piano",
+      "styles": [
+        "ambient"
+      ],
+      "fits": "puzzles, night",
+      "source": null,
+      "rights": "expected public domain, source to read"
+    },
+    {
+      "id": "canon-d",
+      "title": "Canon in D",
+      "author": "Johann Pachelbel",
+      "authorDied": 1706,
+      "knownBy": "wedding canon",
+      "styles": [
+        "guitar rock"
+      ],
+      "fits": "credits",
+      "source": null,
+      "rights": "expected public domain, source to read"
+    }
+  ],
+  "refused": [
+    {
+      "title": "Carmina Burana (O Fortuna)",
+      "why": "Carl Orff died in 1982"
+    },
+    {
+      "title": "Sabre Dance",
+      "why": "Aram Khachaturian died in 1978"
+    },
+    {
+      "title": "Peter and the Wolf",
+      "why": "Sergei Prokofiev died in 1953: not free in every country"
+    },
+    {
+      "title": "Meunier, tu dors",
+      "why": "twentieth century song"
+    },
+    {
+      "title": "Il était un petit navire",
+      "why": "no score of the known tune found before 1900"
+    },
+    {
+      "title": "Boléro",
+      "why": "Maurice Ravel died in 1937, but the work has been the subject of disputes"
+    },
+    {
+      "title": "Film, game and pop music",
+      "why": "protected, even when we play it ourselves"
+    }
+  ]
+}
