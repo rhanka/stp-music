@@ -13,6 +13,10 @@ Music for web games: original pieces, and our own versions of well-known free wo
 
 Licence: MIT. Third-party material, when added, keeps its own licence and notice.
 
+## Band versions
+
+Tools, settings and trials: [bands/](bands/README.md).
+
 ## Pieces
 
 - [Redline District](pieces/redline-district/PROVENANCE.md), CC BY-NC 4.0.
