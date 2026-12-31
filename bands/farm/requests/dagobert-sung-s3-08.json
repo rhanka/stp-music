@@ -4,14 +4,14 @@
  "peak_clip": 10,
  "inference_steps": 30,
  "guidance_scale": 5,
- "seed": 7,
+ "seed": 3,
  "bpm": 180,
  "keyscale": "A major",
  "timesignature": "6",
  "lyrics": "[Verse]\nLe bon roi Dagobert\nAvait sa culotte à l’envers\nLe bon roi Dagobert\nAvait sa culotte à l’envers\nLe grand saint Éloi\nLui dit : ô mon roi\nVotre Majesté est mal culottée\nC’est vrai, lui dit le roi\nJe vais la remettre à l’endroit\n\nLe bon roi Dagobert\nAvait sa culotte à l’envers\nLe bon roi Dagobert\nAvait sa culotte à l’envers\nLe grand saint Éloi\nLui dit : ô mon roi\nVotre Majesté est mal culottée\nC’est vrai, lui dit le roi\nJe vais la remettre à l’endroit",
  "task_type": "cover",
  "src": "dagobert-guide.mp3",
- "caption": "punk rock, 1977 punk, raw distorted electric guitar power chords, fast downstrokes, driving bass guitar, pounding fast drums, crash cymbals, garage recording, aggressive, rebellious, energetic, short and loud, shouted gang vocals, raspy male singer",
+ "caption": "punk rock, 1977 punk, raw distorted electric guitar power chords, fast downstrokes, driving bass guitar, pounding fast drums, crash cymbals, garage recording, aggressive, rebellious, energetic, short and loud, shouted gang vocals, raspy male singer, clear French words, singer in front",
  "vocal_language": "fr",
  "audio_cover_strength": 0.8
 }
