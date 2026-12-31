@@ -1,6 +1,6 @@
 # Bands: one of our scores played in another style
 
-How we turn a free tune into a version that sounds like a band. State on 30 December 2026: the style is found, the instrumental version is being made. No band version is published yet.
+How we turn a free tune into a version that sounds like a band. State on 31 December 2026: a method keeps both the tune and the style, sung or instrumental. The owner has accepted the band without a singer; no piece is chosen for a game yet and none is published.
 
 ## Tools
 
@@ -37,12 +37,34 @@ Build of the runner: `cmake -S . -B build -DCMAKE_BUILD_TYPE=Release && cmake --
 | Same, pop punk (20 %) and ska punk (35 %) | guidance off | not done | refused, style not wanted |
 | From words only, no singer | guidance 7 | funk rock | not sent |
 | From words only, shouted lyrics ([request](requests/punk-sung.json)) | guidance 5 | punk rock, tune recognised | "this is punk", but no lyrics wanted |
-| Cover of our gentle version, instrumental ([request](requests/punk-instrumental.json)) | guidance 5, strength 0.6 | running | |
+| Cover of our gentle version, instrumental ([request](requests/punk-instrumental.json)) | guidance 5, strength 0.6 | punk rock | "this is punk without a singer", but dull: no acceleration, no melody |
+| Same band, tune added on top with a sampled guitar | | | refused: horrible instrument |
 
 - `guidance_scale` is off by default in this runner. Without it the description of the style hardly counts. Use about 5.
 - One seed each: these are single trials, not statistics.
 - Known defects: metallic cymbals and shouts, silent letters pronounced ("furette"), hard start and end. A loop for a game is still to be made.
 - Not tried: the part of the model that plans the piece (`acestep-5Hz-lm`).
+
+## The method that holds the tune
+
+1. Make a **guide**: a plain synthetic voice (Kokoro) that sings the words exactly in pitch and time over a bare rhythm. For an instrumental piece, a simple lead tone takes the place of the voice. Measure it: 95 to 100 % of the notes must be within 50 cents.
+2. Shape the guide itself: intro, tune, dead stop, quiet part with bass and toms, build-up, tune 13 % faster and two semitones higher, final chord. The model follows the shape of the guide far better than words about it.
+3. Play it with `task_type: cover`, `audio_cover_strength` 0.8, `guidance_scale` 5, 30 steps, and the caption of the style. Instrumental: lyrics `[Instrumental]` and "instrumental, no vocals, loud lead guitar melody".
+4. Try several seeds and listen to all of them. Seed 3 was often the most punk, others are cleaner.
+
+The scripts, guides and requests are on the branch `band-farm` (`bands/farm`). They play on GitHub machines, up to 14 pieces at once, about 35 minutes for a piece of one minute.
+
+| Trial (31 December 2026) | Automatic listening |
+|---|---|
+| From words only, words of the song | another tune |
+| `cover-nofsq` from the guide | the robot voice stays |
+| Guide without its voice, sung lyrics | no singer |
+| Notes of a guitar cut out and played again | sounds like a sampler |
+| Guide, cover 0.8 | tune recognised, punk 5 to 9 of 10 |
+| Shaped guide, 16 pieces | stop and faster end heard; the guitar still covers the quiet part |
+| Shaped guide where the lead rests, 12 pieces | bass and toms alone in about half of them; best: furet seed 3 (punk 9 of 10) |
+
+Defects that remain: French words partly garbled when the tempo rises (70 to 90 % understood), some harsh lead notes near the end, endings that sometimes stumble. The notes above are those of a model that listens; the ear of the owner decides.
 
 ## Credits to show
 
