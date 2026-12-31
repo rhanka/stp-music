@@ -4,14 +4,14 @@
  "peak_clip": 10,
  "inference_steps": 30,
  "guidance_scale": 5,
- "seed": 3,
- "bpm": 180,
+ "task_type": "cover",
+ "audio_cover_strength": 0.8,
+ "bpm": 132,
  "keyscale": "A major",
  "timesignature": "6",
- "lyrics": "[Verse]\nLe bon roi Dagobert\nAvait sa culotte à l’envers\nLe bon roi Dagobert\nAvait sa culotte à l’envers\nLe grand saint Éloi\nLui dit : ô mon roi\nVotre Majesté est mal culottée\nC’est vrai, lui dit le roi\nJe vais la remettre à l’endroit\n\nLe bon roi Dagobert\nAvait sa culotte à l’envers\nLe bon roi Dagobert\nAvait sa culotte à l’envers\nLe grand saint Éloi\nLui dit : ô mon roi\nVotre Majesté est mal culottée\nC’est vrai, lui dit le roi\nJe vais la remettre à l’endroit",
- "task_type": "cover",
- "src": "dagobert-guide.mp3",
- "caption": "punk rock, 1977 punk, raw distorted electric guitar power chords, fast downstrokes, driving bass guitar, pounding fast drums, crash cymbals, garage recording, aggressive, rebellious, energetic, short and loud, shouted gang vocals, raspy male singer, clear French words, singer in front",
+ "caption": "punk rock, 1977 punk, raw distorted electric guitar power chords, fast downstrokes, driving bass guitar, pounding drums, garage recording, rebellious and energetic, raspy male singer, clear French words, singer in front, stop and go, quiet breakdown with bass and toms, build-up, faster final chorus",
+ "lyrics": "[Intro]\n\n[Verse]\nLe bon roi Dagobert\nAvait sa culotte à l’envers\nLe bon roi Dagobert\nAvait sa culotte à l’envers\nLe grand saint Éloi\nLui dit : ô mon roi\nVotre Majesté est mal culottée\nC’est vrai, lui dit le roi\nJe vais la remettre à l’endroit\n\n[Break]\n\n[Bridge]\nLe bon roi Dagobert\nAvait sa culotte à l’envers\nLe bon roi Dagobert\nAvait sa culotte à l’envers\nLe grand saint Éloi\nLui dit : ô mon roi\nVotre Majesté est mal culottée\nC’est vrai, lui dit le roi\nJe vais la remettre à l’endroit\n\n[Build-up]\n\n[Chorus]\nLe bon roi Dagobert\nAvait sa culotte à l’envers\nLe bon roi Dagobert\nAvait sa culotte à l’envers\nLe grand saint Éloi\nLui dit : ô mon roi\nVotre Majesté est mal culottée\nC’est vrai, lui dit le roi\nJe vais la remettre à l’endroit\nJe vais la remettre à l’endroit\n\n[Outro]",
  "vocal_language": "fr",
- "audio_cover_strength": 0.8
+ "seed": 3,
+ "src": "dagobert-sung-shape.mp3"
 }

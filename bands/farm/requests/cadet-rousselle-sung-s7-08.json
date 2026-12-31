@@ -1,0 +1,17 @@
+{
+ "output_format": "mp3",
+ "mp3_bitrate": 192,
+ "peak_clip": 10,
+ "inference_steps": 30,
+ "guidance_scale": 5,
+ "task_type": "cover",
+ "audio_cover_strength": 0.8,
+ "bpm": 132,
+ "keyscale": "D major",
+ "timesignature": "6",
+ "caption": "punk rock, 1977 punk, raw distorted electric guitar power chords, fast downstrokes, driving bass guitar, pounding drums, garage recording, rebellious and energetic, raspy male singer, clear French words, singer in front, stop and go, quiet breakdown with bass and toms, build-up, faster final chorus",
+ "lyrics": "[Intro]\n\n[Verse]\nCadet Rousselle a trois maisons\nCadet Rousselle a trois maisons\nQui n’ont ni poutres ni chevrons\nQui n’ont ni poutres ni chevrons\nC’est pour loger les hirondelles\nQue direz-vous d’Cadet Rousselle ?\nAh, ah, ah, mais vraiment\nCadet Rousselle est bon enfant !\n\n[Break]\n\n[Bridge]\nCadet Rousselle a trois maisons\nCadet Rousselle a trois maisons\nQui n’ont ni poutres ni chevrons\nQui n’ont ni poutres ni chevrons\nC’est pour loger les hirondelles\nQue direz-vous d’Cadet Rousselle ?\nAh, ah, ah, mais vraiment\nCadet Rousselle est bon enfant !\n\n[Build-up]\n\n[Chorus]\nCadet Rousselle a trois maisons\nCadet Rousselle a trois maisons\nQui n’ont ni poutres ni chevrons\nQui n’ont ni poutres ni chevrons\nC’est pour loger les hirondelles\nQue direz-vous d’Cadet Rousselle ?\nAh, ah, ah, mais vraiment\nCadet Rousselle est bon enfant !\nCadet Rousselle est bon enfant !\n\n[Outro]",
+ "vocal_language": "fr",
+ "seed": 7,
+ "src": "cadet-rousselle-sung-shape.mp3"
+}

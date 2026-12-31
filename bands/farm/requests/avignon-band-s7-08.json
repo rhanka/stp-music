@@ -4,13 +4,13 @@
  "peak_clip": 10,
  "inference_steps": 30,
  "guidance_scale": 5,
- "seed": 7,
- "bpm": 184,
+ "task_type": "cover",
+ "audio_cover_strength": 0.8,
+ "bpm": 152,
  "keyscale": "D major",
  "timesignature": "2",
+ "caption": "punk rock, 1977 punk, raw distorted electric guitar power chords, fast downstrokes, driving bass guitar, pounding drums, garage recording, rebellious and energetic, instrumental, no vocals, loud lead guitar melody, stop and go, quiet breakdown with bass and toms, build-up, faster final chorus",
  "lyrics": "[Instrumental]",
- "task_type": "cover",
- "src": "avignon-guide.mp3",
- "caption": "punk rock, 1977 punk, raw distorted electric guitar power chords, fast downstrokes, driving bass guitar, pounding fast drums, crash cymbals, garage recording, aggressive, rebellious, energetic, short and loud, instrumental, no vocals, loud lead guitar melody",
- "audio_cover_strength": 0.8
+ "seed": 7,
+ "src": "avignon-band-shape.mp3"
 }
