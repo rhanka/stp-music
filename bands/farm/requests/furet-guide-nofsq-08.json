@@ -1,0 +1,17 @@
+{
+ "output_format": "mp3",
+ "mp3_bitrate": 192,
+ "peak_clip": 10,
+ "inference_steps": 30,
+ "guidance_scale": 5,
+ "seed": 7,
+ "bpm": 176,
+ "keyscale": "D major",
+ "timesignature": "2",
+ "lyrics": "[Verse]\nIl court, il court, le furet\nLe furet du bois, mesdames\nIl court, il court, le furet\nLe furet du bois joli\nIl a passé par ici\nLe furet du bois, mesdames\nIl a passé par ici\nLe furet du bois joli\nIl court, il court, le furet\nLe furet du bois, mesdames\nIl court, il court, le furet\nLe furet du bois joli",
+ "task_type": "cover-nofsq",
+ "src": "furet-guide.mp3",
+ "caption": "punk rock, 1977 punk, raw distorted electric guitar power chords, fast downstrokes, driving bass guitar, pounding fast drums, crash cymbals, garage recording, aggressive, rebellious, energetic, short and loud, shouted gang vocals, raspy male singer",
+ "vocal_language": "fr",
+ "audio_cover_strength": 0.8
+}

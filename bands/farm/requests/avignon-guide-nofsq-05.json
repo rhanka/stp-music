@@ -1,0 +1,17 @@
+{
+ "output_format": "mp3",
+ "mp3_bitrate": 192,
+ "peak_clip": 10,
+ "inference_steps": 30,
+ "guidance_scale": 5,
+ "seed": 7,
+ "bpm": 184,
+ "keyscale": "D major",
+ "timesignature": "2",
+ "lyrics": "[Verse]\nSur le pont d’Avignon\nL’on y danse, l’on y danse\nSur le pont d’Avignon\nL’on y danse tout en rond\nLes beaux m’sieurs font comm’ ça\nLes belles dames font comm’ ça\nSur le pont d’Avignon\nL’on y danse, l’on y danse\nSur le pont d’Avignon\nL’on y danse tout en rond\n\nSur le pont d’Avignon\nL’on y danse, l’on y danse\nSur le pont d’Avignon\nL’on y danse tout en rond\nLes beaux m’sieurs font comm’ ça\nLes belles dames font comm’ ça\nSur le pont d’Avignon\nL’on y danse, l’on y danse\nSur le pont d’Avignon\nL’on y danse tout en rond",
+ "task_type": "cover-nofsq",
+ "src": "avignon-guide.mp3",
+ "caption": "punk rock, 1977 punk, raw distorted electric guitar power chords, fast downstrokes, driving bass guitar, pounding fast drums, crash cymbals, garage recording, aggressive, rebellious, energetic, short and loud, shouted gang vocals, raspy male singer",
+ "vocal_language": "fr",
+ "audio_cover_strength": 0.5
+}

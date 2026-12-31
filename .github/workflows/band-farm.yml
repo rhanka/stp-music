@@ -6,7 +6,6 @@ on:
     paths: ['bands/farm/**', '.github/workflows/band-farm.yml']
 permissions:
   contents: read
-concurrency: { group: band-farm, cancel-in-progress: false }
 jobs:
   prepare:
     runs-on: ubuntu-24.04
