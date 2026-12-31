@@ -1,0 +1,15 @@
+{
+ "task_type": "text2music",
+ "timesignature": "4",
+ "output_format": "mp3",
+ "mp3_bitrate": 192,
+ "peak_clip": 10,
+ "inference_steps": 30,
+ "guidance_scale": 5,
+ "seed": 7,
+ "duration": 45,
+ "bpm": 160,
+ "keyscale": "D minor",
+ "caption": "pirate folk punk, accordion and fiddle lead melody, distorted guitars, upright bass, stomping drums, rowdy, sea shanty, instrumental, no vocals, stops, accelerating finale",
+ "lyrics": "[Instrumental]"
+}

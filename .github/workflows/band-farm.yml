@@ -1,0 +1,39 @@
+# Plays the requests of bands/farm on GitHub machines, several at once. Runs only for the branch band-farm.
+name: Band farm
+on:
+  push:
+    branches: [band-farm]
+    paths: ['bands/farm/**', '.github/workflows/band-farm.yml']
+permissions:
+  contents: read
+concurrency: { group: band-farm, cancel-in-progress: false }
+jobs:
+  prepare:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 40
+    outputs: { list: '${{ steps.list.outputs.list }}' }
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+      - uses: actions/cache@55cc8345863c7cc4c66a329aec7e433d2d1c52a9 # v6.1.0
+        id: kept
+        with: { path: farm, key: band-farm-1 }
+      - if: steps.kept.outputs.cache-hit != 'true'
+        run: bash bands/farm/prepare.sh
+      - id: list
+        run: echo "list=$(ls bands/farm/requests | sed 's/.json$//' | jq -Rnc '[inputs]')" >> "$GITHUB_OUTPUT"
+  play:
+    needs: prepare
+    runs-on: ubuntu-24.04
+    timeout-minutes: 90
+    strategy:
+      fail-fast: false
+      max-parallel: 14
+      matrix: { piece: '${{ fromJSON(needs.prepare.outputs.list) }}' }
+    env: { PIECE: '${{ matrix.piece }}' }
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+      - uses: actions/cache@55cc8345863c7cc4c66a329aec7e433d2d1c52a9 # v6.1.0
+        with: { path: farm, key: band-farm-1, fail-on-cache-miss: true }
+      - run: bash bands/farm/play-one.sh "$PIECE"
+      - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        with: { name: 'piece-${{ matrix.piece }}', path: out, retention-days: 14 }

@@ -1,0 +1,16 @@
+{
+ "task_type": "text2music",
+ "timesignature": "4",
+ "output_format": "mp3",
+ "mp3_bitrate": 192,
+ "peak_clip": 10,
+ "inference_steps": 30,
+ "guidance_scale": 5,
+ "seed": 7,
+ "duration": 45,
+ "bpm": 184,
+ "keyscale": "G major",
+ "caption": "punk rock, 1977 punk, raw distorted electric guitar power chords, fast downstrokes, driving bass guitar, pounding fast drums, crash cymbals, garage recording, aggressive, rebellious, energetic, short and loud, shouted gang vocals, raspy male singer, stop and go, quiet breakdown with bass and toms, build-up, faster frantic final chorus",
+ "vocal_language": "fr",
+ "lyrics": "[Intro - Drum fill]\n\n[Verse]\nAlouette, gentille alouette\nAlouette, je te plumerai\nJe te plumerai la tête\nEt la tête, et la tête\n\n[Chorus]\nAlouette, alouette, oh\nAlouette, gentille alouette\n\n[Breakdown - bass and toms]\nAlouette, gentille alouette\nAlouette, je te plumerai\nJe te plumerai la tête\nEt la tête, et la tête\n\n[Final Chorus - faster, gang vocals]\nAlouette, alouette, oh\nAlouette, gentille alouette\nAlouette, alouette, oh\nAlouette, gentille alouette\n\n[Outro - Final chord]"
+}
